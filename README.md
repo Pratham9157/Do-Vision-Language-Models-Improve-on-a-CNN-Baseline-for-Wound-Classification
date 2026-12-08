@@ -2,7 +2,7 @@
 
 **A pre-registered study on lower-limb wound images.** Pratham Rathod, Sanjana Meena (MNIT Jaipur)
 
-Paper: [`deliverables/WoundVLM_IEEE_paper_latex.pdf`](deliverables/WoundVLM_IEEE_paper_latex.pdf) · Slides: [`deliverables/WoundVLM_presentation.pptx`](deliverables/WoundVLM_presentation.pptx) · Demo video: https://youtu.be/F54hzOBhWis
+Paper: [`deliverables/Report_IEEE_format.pdf`](deliverables/Report_IEEE_format.pdf) · Slides: [`deliverables/presentation_final.pptx`](deliverables/presentation_final.pptx) · Presentation video: https://youtu.be/F54hzOBhWis
 
 We classify the wound type (venous, pressure, trauma, diabetic, surgical, other) in photos of lower-limb and foot
 wounds. We compare a fine-tuned **ResNet50** with frozen **vision-language models (VLMs)** in three situations:
@@ -91,7 +91,7 @@ All result tables are in [`results/`](results/): [`07_summary.md`](results/07_su
 | `tools/posthoc.py` | Post-hoc tables in `results/08_posthoc/` (per-class F1, text audit, AZH comparisons) |
 | `data/processed/index.csv` | Our split table: label, duplicate group, inclusion status, fold and crop box for every image (no images) |
 | `results/` | Our final tables and figures |
-| `deliverables/` | The paper (PDF) and the presentation (PPTX, with the demo video embedded) |
+| `deliverables/` | The paper (PDF) and the presentation (PPTX) |
 
 ## How to reproduce
 
