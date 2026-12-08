@@ -2,7 +2,7 @@
 
 **A pre-registered study on lower-limb wound images.** Pratham Rathod, Sanjana Meena (MNIT Jaipur)
 
-Paper: [`deliverables/WoundVLM_IEEE_paper_latex.pdf`](deliverables/WoundVLM_IEEE_paper_latex.pdf) · Slides: [`deliverables/WoundVLM_presentation.pptx`](deliverables/WoundVLM_presentation.pptx) · Demo video: https://youtu.be/hc28PzI8iSE
+Paper: [`deliverables/WoundVLM_IEEE_paper_latex.pdf`](deliverables/WoundVLM_IEEE_paper_latex.pdf) · Slides: [`deliverables/WoundVLM_presentation.pptx`](deliverables/WoundVLM_presentation.pptx) · Demo video: https://youtu.be/F54hzOBhWis
 
 We classify the wound type (venous, pressure, trauma, diabetic, surgical, other) in photos of lower-limb and foot
 wounds. We compare a fine-tuned **ResNet50** with frozen **vision-language models (VLMs)** in three situations:
